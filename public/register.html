@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>إنشاء حساب | أبطال الغد</title>
+</head>
+
+<body style="
+  margin:0;
+  font-family: Arial, sans-serif;
+  background-color:#f2f6fa;
+">
+
+  <!-- ===== Navbar (زي صفحة الفيديوهات) ===== -->
+  <div style="
+    background-color:#0b67b2;
+    padding:10px;
+    text-align:center;
+    border-radius:0 0 8px 8px;
+  ">
+    <h1 style="color:white; margin:0;">
+      إنشاء حساب جديد
+    </h1>
+  </div>
+
+
+
+  <!-- ===== Register Card ===== -->
+  <div style="
+    background-color:white;
+    width:65%;
+    margin:30px auto;
+    padding:30px;
+    border-radius:10px;
+    border:2px solid #0b67b2;
+  ">
+
+    <h2 style="color:#0b67b2; text-align:center;">
+      بيانات المستخدم
+    </h2>
+
+    <label>الاسم بالكامل</label><br>
+    <input type="text" id="name" placeholder="اكتب اسمك"
+      style="width:100%; padding:12px; margin:10px 0 20px;"><br>
+
+    <label>البريد الإلكتروني</label><br>
+    <input type="email" id="email" placeholder="example@email.com"
+      style="width:100%; padding:12px; margin:10px 0 20px;"><br>
+
+    <label>كلمة المرور</label><br>
+    <input type="password" id="password" placeholder="********"
+      style="width:100%; padding:12px; margin:10px 0 20px;"><br>
+
+    <label>تأكيد كلمة المرور</label><br>
+    <input type="password" id="confirm" placeholder="********"
+      style="width:100%; padding:12px; margin:10px 0 25px;"><br>
+
+    <label>نوع الحساب</label><br>
+    <select id="role" style="width:100%; padding:12px; margin:10px 0 25px;">
+      <option>شخص من ذوي الهمم</option>
+      <option>صاحب عمل</option>
+    </select>
+
+    <button
+      onclick="register()"
+      style="
+        background-color:#0b67b2;
+        color:white;
+        padding:12px 35px;
+        border:none;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer;
+        display:block;
+        margin:0 auto;
+        transition:0.3s;
+      "
+      onmouseover="this.style.backgroundColor='#4c8fd1'"
+      onmouseout="this.style.backgroundColor='#0b67b2'">
+      إنشاء حساب
+    </button>
+
+    <p id="result" style="text-align:center; margin-top:15px;"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

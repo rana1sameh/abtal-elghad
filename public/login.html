@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول | أبطال الغد</title>
+</head>
+
+<body style="
+  margin:0;
+  font-family: Arial, sans-serif;
+  background-color:#f2f6fa;
+">
+
+  <!-- ===== Navbar (زي صفحة الفيديوهات) ===== -->
+  <div style="
+    background-color:#0b67b2;
+    padding:10px;
+    text-align:center;
+    border-radius:0 0 8px 8px;
+  ">
+    <h1 style="color:white; margin:0;">
+      تسجيل الدخول
+    </h1>
+  </div>
+
+  
+
+  <!-- ===== Login Card ===== -->
+  <div style="
+    background-color:white;
+    width:60%;
+    margin:30px auto;
+    padding:30px;
+    border-radius:10px;
+    border:2px solid #0b67b2;
+  ">
+
+    <h2 style="color:#0b67b2; text-align:center;">
+      دخول المستخدم
+    </h2>
+
+    <label>البريد الإلكتروني</label><br>
+    <input type="email" id="email" placeholder="example@email.com"
+      style="width:100%; padding:12px; margin:10px 0 20px;"><br>
+
+    <label>كلمة المرور</label><br>
+    <input type="password" id="password" placeholder="********"
+      style="width:100%; padding:12px; margin:10px 0 25px;"><br>
+
+    <button
+      onclick="login()"
+      style="
+        background-color:#0b67b2;
+        color:white;
+        padding:12px 30px;
+        border:none;
+        border-radius:6px;
+        font-size:16px;
+        cursor:pointer;
+        display:block;
+        margin:0 auto;
+        transition:0.3s;
+      "
+      onmouseover="this.style.backgroundColor='#4c8fd1'"
+      onmouseout="this.style.backgroundColor='#0b67b2'">
+      تسجيل الدخول
+    </button>
+
+    <p id="result" style="text-align:center; margin-top:15px;"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

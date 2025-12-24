@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تقديم الوظيفة | أبطال الغد</title>
+</head>
+
+<body style="margin:0; font-family: Arial, sans-serif; background-color:#f2f6fa;">
+
+  <!-- ===== Header (زي صفحة الفيديوهات) ===== -->
+  <div style="
+    background-color:#0b67b2;
+    padding:10px;
+    text-align:center;
+    border-radius:0 0 8px 8px;
+  ">
+    <h1 style="color:white; margin:0;">
+      تقديم الوظيفة
+    </h1>
+  </div>
+
+  <!-- ===== Back Button (زي الفيديوهات) ===== -->
+  <div style="padding:20px;">
+    <a href="home.html" style="
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      text-decoration:none;
+      color:#0b67b2;
+      font-size:16px;
+      font-weight:bold;
+    ">
+      ← الرجوع للصفحة الرئيسية
+    </a>
+  </div>
+
+  <!-- ===== Form ===== -->
+  <div style="
+    background-color:white;
+    width:70%;
+    margin:20px auto 40px;
+    padding:25px;
+    border-radius:10px;
+    border:2px solid #0b67b2;
+  ">
+
+    <label>الاسم</label><br>
+    <input id="name" type="text" placeholder="اكتب اسمك"
+      style="width:100%; padding:10px; margin:8px 0 15px;"><br>
+
+    <label>السن</label><br>
+    <input id="age" type="number" placeholder="اكتب سنك"
+      style="width:100%; padding:10px; margin:8px 0 15px;"><br>
+
+    <label>رقم الموبايل</label><br>
+    <input id="phone" type="text" placeholder="01xxxxxxxxx"
+      style="width:100%; padding:10px; margin:8px 0 15px;"><br>
+
+    <label>محل الإقامة</label><br>
+    <input id="address" type="text" placeholder="ساكن فين؟"
+      style="width:100%; padding:10px; margin:8px 0 15px;"><br>
+
+    <label>احكي عن موهبتك</label><br>
+    <textarea id="talent" rows="4" placeholder="اكتب نبذة بسيطة عن موهبتك"
+      style="width:100%; padding:10px; margin:8px 0 20px;"></textarea>
+
+    <button onclick="submitForm()" style="
+      background-color:#0b67b2;
+      color:white;
+      padding:12px 30px;
+      border:none;
+      border-radius:6px;
+      font-size:16px;
+      cursor:pointer;
+      display:block;
+      margin:0 auto;
+    ">
+      حفظ البيانات
+    </button>
+
+    <p id="result" style="text-align:center;margin-top:15px;color:#0b67b2;"></p>
+
+  </div>
+
+  <!-- ===== Script ===== -->
+  <script>
+    async function submitForm() {
+      const data = {
+        name: document.getElementById("name").value,
+        age: document.getElementById("age").value,
+        phone: document.getElementById("phone").value,
+        address: document.getElementById("address").value,
+        talent: document.getElementById("talent").value
+      };
+
+      const res = await fetch("/api/apply", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      });
+
+      const result = await res.json();
+      document.getElementById("result").innerText = result.message;
+    }
+  </script>
+
+</body>
+</html>

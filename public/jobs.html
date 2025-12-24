@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>فرص العمل | أبطال الغد</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    .jobs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+
+    .job-card {
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      border-right:6px solid #0b67b2;
+      display:flex;
+      gap:20px;
+      direction:ltr;
+      transition:0.3s;
+    }
+
+    .job-card:hover {
+      transform: translateY(-5px);
+      box-shadow:0 6px 15px rgba(0,0,0,0.12);
+    }
+
+    @media (max-width: 900px) {
+      .jobs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body style="margin:0;font-family:Arial, sans-serif;background-color:#f5f7fa;">
+
+  <!-- Header -->
+  <div style="background-color:#0b67b2;padding:10px;text-align:center;border-radius:0 0 8px 8px;">
+    <h1 style="color:white;margin:0;">فرص العمل</h1>
+  </div>
+
+  <!-- Back -->
+  <div style="padding:20px;">
+    <a href="home.html" style="text-decoration:none;color:#0b67b2;font-weight:bold;">
+      ← الرجوع للصفحة الرئيسية
+    </a>
+  </div>
+
+  <div id="jobs" style="padding:40px;" dir="rtl">
+    <h2 style="color:#0b67b2;">فرص العمل المتاحة</h2>
+    <p>اختر المجال المناسب لك وابدأ التقديم بثقة.</p>
+
+    <div class="jobs-grid">
+
+      <!-- ===== الرسم ===== -->
+      <div class="job-card">
+        <img src="https://i.pinimg.com/1200x/76/dd/a2/76dda29e54291702b6d35d76a45ff40f.jpg"
+             style="width:180px;height:180px;border-radius:8px;object-fit:cover;">
+        <div style="flex:1;direction:rtl;">
+          <h3 style="color:#0b67b2;display:flex;gap:10px;align-items:center;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="#0b67b2" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3C7.03 3 3 7.03 3 12s4.03 9 9 9c.55 0 1-.45 1-1 0-.28-.11-.53-.29-.71-.18-.18-.29-.43-.29-.71 0-.55.45-1 1-1h1.5c2.49 0 4.5-2.01 4.5-4.5C19.5 7.26 16.19 3 12 3zm-5 9c-.83 0-1.5-.67-1.5-1.5S6.17 9 7 9s1.5.67 1.5 1.5S7.83 12 7 12zm3-4c-.83 0-1.5-.67-1.5-1.5S9.17 5 10 5s1.5.67 1.5 1.5S10.83 8 10 8zm4 0c-.83 0-1.5-.67-1.5-1.5S13.17 5 14 5s1.5.67 1.5 1.5S14.83 8 14 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.17 9 17 9s1.5.67 1.5 1.5S17.83 12 17 12z"/>
+            </svg>
+            الرسم
+          </h3>
+          <p>فرص للعمل في التصميم والرسم والرسوم التوضيحية.</p>
+          <ul>
+            <li>تصميم شعارات</li>
+            <li>رسم شخصيات</li>
+            <li>تصميم بوستات</li>
+          </ul>
+          <a href="apply.html" style="background:#0b67b2;color:white;padding:10px 22px;border-radius:6px;text-decoration:none;">قدّم الآن</a>
+        </div>
+      </div>
+
+      <!-- ===== البرمجة ===== -->
+      <div class="job-card">
+        <img src="https://i.pinimg.com/1200x/5e/2d/52/5e2d521588d0cab1ada7f953475dc419.jpg"
+             style="width:180px;height:180px;border-radius:8px;object-fit:cover;">
+        <div style="flex:1;direction:rtl;">
+          <h3 style="color:#0b67b2;display:flex;gap:10px;align-items:center;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="#0b67b2" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/>
+            </svg>
+            البرمجة
+          </h3>
+          <p>فرص للعمل في تصميم وبرمجة المواقع والتطبيقات.</p>
+          <ul>
+            <li>تصميم مواقع</li>
+            <li>برمجة تطبيقات</li>
+            <li>ألعاب تعليمية</li>
+          </ul>
+          <a href="apply.html" style="background:#0b67b2;color:white;padding:10px 22px;border-radius:6px;text-decoration:none;">قدّم الآن</a>
+        </div>
+      </div>
+
+      <!-- ===== الكتابة ===== -->
+      <div class="job-card">
+        <img src="https://i.pinimg.com/736x/dc/70/ad/dc70ad471ea2834633c9f12e55328dfe.jpg"
+             style="width:180px;height:180px;border-radius:8px;object-fit:cover;">
+        <div style="flex:1;direction:rtl;">
+          <h3 style="color:#0b67b2;display:flex;gap:10px;align-items:center;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="#0b67b2" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm2.92 2.83H5v-.92l9.06-9.06.92.92L5.92 20.08zM20.71 7.04a1.003 1.003 0 000-1.42l-2.34-2.34a1.003 1.003 0 00-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z"/>
+            </svg>
+            الكتابة
+          </h3>
+          <p>فرص للعمل في كتابة المحتوى والإبداع الأدبي.</p>
+          <ul>
+            <li>مقالات</li>
+            <li>قصص قصيرة</li>
+            <li>محتوى مواقع</li>
+          </ul>
+          <a href="apply.html" style="background:#0b67b2;color:white;padding:10px 22px;border-radius:6px;text-decoration:none;">قدّم الآن</a>
+        </div>
+      </div>
+
+      <!-- ===== الموسيقى ===== -->
+      <div class="job-card">
+        <img src="https://i.pinimg.com/736x/20/42/d9/2042d92bc425a25b343038d6e2362432.jpg"
+             style="width:180px;height:180px;border-radius:8px;object-fit:cover;">
+        <div style="flex:1;direction:rtl;">
+          <h3 style="color:#0b67b2;display:flex;gap:10px;align-items:center;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="#0b67b2" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3v10.55A4 4 0 1014 17V7h4V3h-6z"/>
+            </svg>
+            الموسيقى
+          </h3>
+          <p>فرص للعمل في التأليف والتسجيل والتعليم الموسيقي.</p>
+          <ul>
+            <li>تأليف</li>
+            <li>تسجيل صوتي</li>
+            <li>تعليم أونلاين</li>
+          </ul>
+          <a href="apply.html" style="background:#0b67b2;color:white;padding:10px 22px;border-radius:6px;text-decoration:none;">قدّم الآن</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
